@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Sky Shooter Game - Fahmi</title>
+
+  <!-- CSS Shooter -->
+  <link rel="stylesheet" href="style-shooter.css">
+
+  <!-- Font Awesome Icon -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  >
+</head>
+
+<body>
+
+  <main class="shooter-page">
+
+    <!-- HEADER -->
+    <section class="shooter-header">
+      <p class="game-label">Mini Browser Game</p>
+
+      <h1>Sky Shooter</h1>
+
+      <p class="game-description">
+        Kendalikan pesawat, tembak musuh yang datang dari atas, kumpulkan skor, dan jangan sampai nyawa habis.
+      </p>
+    </section>
+
+    <!-- GAME LAYOUT -->
+    <section class="shooter-wrapper">
+
+      <!-- LEFT PANEL -->
+      <aside class="game-panel left-panel">
+
+        <div class="panel-card">
+          <span>Score</span>
+          <h2 id="scoreText">0</h2>
+        </div>
+
+        <div class="panel-card">
+          <span>Lives</span>
+          <h2 id="livesText">3</h2>
+        </div>
+
+        <div class="panel-card">
+          <span>Level</span>
+          <h2 id="levelText">1</h2>
+        </div>
+
+      </aside>
+
+      <!-- GAME AREA -->
+      <section class="game-stage-section">
+
+        <div class="stage-topbar">
+          <div>
+            <span>Status</span>
+            <h3 id="statusText">Ready</h3>
+          </div>
+
+          <div class="stage-badge">
+            <i class="fa-solid fa-jet-fighter"></i>
+            Arcade Mode
+          </div>
+        </div>
+
+        <!-- AREA UTAMA GAME -->
+        <div class="game-stage" id="gameStage">
+
+          <!-- Background effect -->
+          <div class="stars-layer stars-layer-one"></div>
+          <div class="stars-layer stars-layer-two"></div>
+
+          <!-- Overlay awal / pause / game over -->
+          <div class="game-overlay" id="gameOverlay">
+            <h2 id="overlayTitle">SKY SHOOTER</h2>
+            <p id="overlayText">Klik Start untuk mulai bermain.</p>
+          </div>
+
+          <!-- Player Plane -->
+          <div class="player-plane" id="playerPlane">
+            <i class="fa-solid fa-jet-fighter-up"></i>
+          </div>
+
+          <!-- Bullet dan enemy akan dibuat lewat JavaScript -->
+
+          <!-- Effect explosion juga akan dibuat lewat JavaScript -->
+
+        </div>
+
+        <!-- MOBILE CONTROLS -->
+        <div class="mobile-controls">
+
+          <button id="leftButton" type="button" aria-label="Move Left">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+
+          <button id="shootButton" type="button" aria-label="Shoot">
+            <i class="fa-solid fa-crosshairs"></i>
+          </button>
+
+          <button id="rightButton" type="button" aria-label="Move Right">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+
+        </div>
+
+      </section>
+
+      <!-- RIGHT PANEL -->
+      <aside class="game-panel right-panel">
+
+        <div class="panel-card control-card">
+          <span>Controls</span>
+
+          <ul>
+            <li><b>←</b> Move Left</li>
+            <li><b>→</b> Move Right</li>
+            <li><b>Space</b> Shoot</li>
+            <li><b>P</b> Pause</li>
+          </ul>
+        </div>
+
+        <div class="panel-card mission-card">
+          <span>Mission</span>
+
+          <p>
+            Tembak pesawat musuh sebelum mereka melewati area bawah. Setiap musuh yang lolos akan mengurangi nyawa.
+          </p>
+        </div>
+
+        <div class="button-group">
+          <button id="startButton" class="start-button" type="button">
+            <i class="fa-solid fa-play"></i>
+            Start
+          </button>
+
+          <button id="pauseButton" class="pause-button" type="button">
+            <i class="fa-solid fa-pause"></i>
+            Pause
+          </button>
+
+          <button id="resetButton" class="reset-button" type="button">
+            <i class="fa-solid fa-rotate-left"></i>
+            Reset
+          </button>
+        </div>
+
+      </aside>
+
+    </section>
+
+    <!-- RESULT / INFO -->
+    <section class="game-result" id="gameResult">
+      <h2 id="resultTitle">Ready to Fly</h2>
+
+      <p id="resultText">
+        Klik Start, lalu gunakan tombol panah kiri/kanan dan Space untuk menembak.
+      </p>
+    </section>
+
+  </main>
+
+  <!-- JS Shooter -->
+  <script src="script-shooter.js"></script>
+
+</body>
+</html>
